@@ -18,5 +18,5 @@ from django.urls import path
 from calculator import views
 
 urlpatterns = [
-    path('api/calculate', views.calculate, name='calculate'),
+    path('api/charging_calculate', views.calculate, name='calculate'),
 ]
